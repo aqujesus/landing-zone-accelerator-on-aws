@@ -30,6 +30,7 @@ enabledRegions:
   # - ap-southeast-3
   # - ca-west-1
   # - mx-central-1
+  # - sa-west-1
 
 # useV2Stacks: true
 managementAccountAccessRole: AWSControlTowerExecution

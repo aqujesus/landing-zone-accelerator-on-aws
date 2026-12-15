@@ -59,6 +59,7 @@ const regionsInfo: Record<string, RegionInfo> = {
   'me-south-1': { azId: 'mes1-az', elbAccount: '076674570225', optIn: true },
   'mx-central-1': { azId: 'mxc1-az', elbAccount: undefined, optIn: true },
   'sa-east-1': { azId: 'sae1-az', elbAccount: '507241528517', optIn: false },
+  'sa-west-1': { azId: 'saw1-az', elbAccount: undefined, optIn: true },
   'us-east-1': { azId: 'use1-az', elbAccount: '127311923021', optIn: false },
   'us-east-2': { azId: 'use2-az', elbAccount: '033677994240', optIn: false },
   'us-gov-west-1': { azId: 'usgw1-az', elbAccount: '048591011584', optIn: false },
